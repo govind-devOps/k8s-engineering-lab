@@ -16,7 +16,6 @@ A hands-on Kubernetes learning and engineering repository covering:
 - Troubleshooting Scenarios
 - AWS EKS
 - CKA Preparation
-```text
 
 ## Repository Structure
 
