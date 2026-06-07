@@ -1,2 +1,31 @@
-# k8s-engineering-lab
-Hands-on Kubernetes engineering lab featuring kubeadm, AWS EKS, CKA preparation, troubleshooting, production best practices, and real-world projects.
+# K8s Engineering Lab
+
+A hands-on Kubernetes learning and engineering repository covering:
+
+## Topics
+
+- Kubernetes Fundamentals
+- Kubeadm Cluster Setup
+- Container Runtime (containerd)
+- Cluster Networking
+- Storage & Persistent Volumes
+- RBAC & Security
+- Ingress Controllers
+- Monitoring & Logging
+- Backup & Restore
+- Troubleshooting Scenarios
+- AWS EKS
+- CKA Preparation
+
+## Repository Structure
+
+01-kubeadm-installation/
+02-containerd-runtime/
+03-networking/
+04-storage/
+05-rbac-security/
+06-ingress/
+07-monitoring/
+08-backup-restore/
+09-troubleshooting/
+10-projects/
