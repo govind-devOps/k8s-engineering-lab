@@ -3,7 +3,7 @@
 A hands-on Kubernetes learning and engineering repository covering:
 
 ## Topics
-
+```text
 - Kubernetes Fundamentals
 - Kubeadm Cluster Setup
 - Container Runtime (containerd)
@@ -16,6 +16,7 @@ A hands-on Kubernetes learning and engineering repository covering:
 - Troubleshooting Scenarios
 - AWS EKS
 - CKA Preparation
+```text
 
 ## Repository Structure
 
